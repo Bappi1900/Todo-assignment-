@@ -25,7 +25,7 @@ app.use(express.json());
 
 
 app.use(express.urlencoded({extended: false}));
-app.use('/details',todoRouter);
+app.use('/', todoRouter);
 
 
 
